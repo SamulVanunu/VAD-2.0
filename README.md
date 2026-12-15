@@ -9,4 +9,15 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/manifest.json`
 
-## Siteler (0)
+## Siteler (11)
+- Asya Animeleri — https://asyaanimeleri.top
+- ATV — https://www.atv.com.tr
+- Ddizi — https://www.ddizi.tel
+- DiziBal — https://dizibal.org
+- DiziBox — https://ddizibox.icu
+- Dizibox İzle — https://diziboxizle.com
+- DiziKorea — https://dizikorea3.com
+- Dizilla — https://dizilla.la
+- DiziMom — https://ddizimom.biz
+- Çizgi ve Dizi — https://cizgivedizi.net
+- ÇizgiMax — https://cizgimax.online
