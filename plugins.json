@@ -182,26 +182,6 @@
         "name": "DiziKorea"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.la&sz=128",
-        "fileHash": "sha256-a8de5cf6686d55a70862c48556118bd6b97cd501b73333bc7087edc4473d3551",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
-        "fileSize": 132446,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "SamulVanunu"
-        ],
-        "tvTypes": [
-            "TvSeries"
-        ],
-        "version": 12001,
-        "internalName": "Dizilla",
-        "description": "Dizilla (dizilla.la) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Dizilla.cs3",
-        "name": "Dizilla"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=ddizimom.biz&sz=128",
         "fileHash": "sha256-947886c2d0aaef9f66d49b30da8ae4f7867a6f4d84703e831017c8608878594a",
         "apiVersion": 1,
@@ -220,5 +200,67 @@
         "description": "DiziMom (ddizimom.biz) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/DiziMom.cs3",
         "name": "DiziMom"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilm.org&sz=128",
+        "fileHash": "sha256-f1d13dc8af888f95f64b99f7b4a53c00f148f2a6eadca31869ace1fcef64be7b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132599,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FullHDFilm",
+        "description": "Full HD Film (fullhdfilm.org) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/FullHDFilm.cs3",
+        "name": "FullHDFilm"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=4kdizi.com&sz=128",
+        "fileHash": "sha256-9533ec9e8b63f163a1779857ce213d9126c60ff3fda2401d2bd37f13328edb73",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132418,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FullHDFilm2",
+        "description": "Full HD Film (4kdizi.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/FullHDFilm2.cs3",
+        "name": "FullHDFilm2"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
+        "fileHash": "sha256-e7895503049055c96c1d866674ab8d9e818d19da6ded09d2d0d28797e964aa37",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 136653,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 12001,
+        "internalName": "TRPaket",
+        "description": "10 siteli paket: Asya Animeleri, ATV, Ddizi, DiziBal, DiziBox, Dizibox \u0130zle, DiziKorea, DiziMom, Full HD Film, Full HD Film",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/TRPaket.cs3",
+        "name": "TRPaket"
     }
 ]
