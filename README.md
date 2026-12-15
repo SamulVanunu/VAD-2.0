@@ -21,4 +21,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **DiziKorea** — https://dizikorea3.com
 - **Dizilla** — https://dizilla.la
 - **DiziMom** — https://ddizimom.biz
+- **Full HD Film** — https://fullhdfilm.org
 

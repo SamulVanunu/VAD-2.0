@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-15T14:08:12.797Z",
+  "builtAt": "2026-12-15T16:17:10.442Z",
   "repo": "SamulVanunu/VAD-2.0",
-  "sites": 11,
+  "sites": 12,
   "bundles": 0,
   "cloudstreamModules": [
     "AsyaAnimeleri",
@@ -14,8 +14,9 @@
     "DiziboxIzle",
     "DiziKorea",
     "Dizilla",
-    "DiziMom"
+    "DiziMom",
+    "FullHDFilm"
   ],
-  "nuvioProviders": 11,
+  "nuvioProviders": 12,
   "errors": []
 }
