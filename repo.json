@@ -1,0 +1,8 @@
+{
+  "name": "VADİ",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/plugins.json"
+  ]
+}

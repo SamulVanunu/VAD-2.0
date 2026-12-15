@@ -1,0 +1,52 @@
+{
+  "name": "VADİ",
+  "version": "2026.12.15",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "SamulVanunu",
+  "scrapers": [
+    {
+      "id": "hdfilmizle",
+      "name": "HDFilmizle",
+      "description": "hdfilmizle.best — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "SamulVanunu",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmizle.best&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "setfilmizle",
+      "name": "Set Film izle",
+      "description": "setfilmizle.ltd — Pêvek ile üretildi",
+      "version": "12.0.6",
+      "author": "SamulVanunu",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/setfilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
