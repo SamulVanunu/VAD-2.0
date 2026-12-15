@@ -2,14 +2,14 @@
   "name": "VADİ",
   "version": "2026.12.15",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
-  "author": "SamulVanunu",
+  "author": "SAMUELVANUNU",
   "scrapers": [
     {
       "id": "asyaanimeleri",
       "name": "Asya Animeleri",
       "description": "asyaanimeleri.top — Pêvek ile üretildi",
       "version": "12.0.1",
-      "author": "SamulVanunu",
+      "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
       ],
@@ -30,7 +30,7 @@
       "name": "ATV",
       "description": "atv.com.tr — Pêvek ile üretildi",
       "version": "12.0.1",
-      "author": "SamulVanunu",
+      "author": "SAMUELVANUNU",
       "supportedTypes": [
         "movie",
         "tv"
@@ -52,7 +52,7 @@
       "name": "ÇizgiMax",
       "description": "cizgimax.online — Pêvek ile üretildi",
       "version": "12.0.1",
-      "author": "SamulVanunu",
+      "author": "SAMUELVANUNU",
       "supportedTypes": [
         "movie",
         "tv"
@@ -74,7 +74,7 @@
       "name": "Çizgi ve Dizi",
       "description": "cizgivedizi.net — Pêvek ile üretildi",
       "version": "12.0.1",
-      "author": "SamulVanunu",
+      "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
       ],
@@ -95,7 +95,7 @@
       "name": "Ddizi",
       "description": "ddizi.tel — Pêvek ile üretildi",
       "version": "12.0.1",
-      "author": "SamulVanunu",
+      "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
       ],
@@ -116,7 +116,7 @@
       "name": "DiziBal",
       "description": "dizibal.org — Pêvek ile üretildi",
       "version": "12.0.1",
-      "author": "SamulVanunu",
+      "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
       ],
@@ -137,7 +137,7 @@
       "name": "DiziBox",
       "description": "ddizibox.icu — Pêvek ile üretildi",
       "version": "12.0.1",
-      "author": "SamulVanunu",
+      "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
       ],
@@ -158,7 +158,7 @@
       "name": "Dizibox İzle",
       "description": "diziboxizle.com — Pêvek ile üretildi",
       "version": "12.0.1",
-      "author": "SamulVanunu",
+      "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
       ],
@@ -179,7 +179,7 @@
       "name": "DiziKorea",
       "description": "dizikorea3.com — Pêvek ile üretildi",
       "version": "12.0.1",
-      "author": "SamulVanunu",
+      "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
       ],
@@ -200,7 +200,7 @@
       "name": "DiziMom",
       "description": "ddizimom.biz — Pêvek ile üretildi",
       "version": "12.0.1",
-      "author": "SamulVanunu",
+      "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
       ],
@@ -221,7 +221,7 @@
       "name": "Full HD Film",
       "description": "fullhdfilm.org — Pêvek ile üretildi",
       "version": "12.0.1",
-      "author": "SamulVanunu",
+      "author": "SAMUELVANUNU",
       "supportedTypes": [
         "movie",
         "tv"
@@ -243,7 +243,7 @@
       "name": "Full HD Film",
       "description": "4kdizi.com — Pêvek ile üretildi",
       "version": "12.0.1",
-      "author": "SamulVanunu",
+      "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
       ],
