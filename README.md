@@ -19,8 +19,9 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **DiziBox** — https://ddizibox.icu
 - **Dizibox İzle** — https://diziboxizle.com
 - **DiziKorea** — https://dizikorea3.com
-- **Dizilla** — https://dizilla.la
 - **DiziMom** — https://ddizimom.biz
 - **Full HD Film** — https://fullhdfilm.org
 - **Full HD Film** — https://www.4kdizi.com
 
+## Paketler
+- **TR**: asyaanimeleri, atv, ddizi, dizibal, dizibox, diziboxizle, dizikorea, dizimom, fullhdfilm, fullhdfilm2
