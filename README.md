@@ -22,3 +22,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Full HD Film — https://www.4kdizi.com
 - Çizgi ve Dizi — https://cizgivedizi.net
 - ÇizgiMax — https://cizgimax.online
+
+## Paketler
+- TR: asyaanimeleri, atv, ddizi, dizibal, dizibox, diziboxizle, dizikorea, dizimom, fullhdfilm, fullhdfilm2
