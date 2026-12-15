@@ -1,10 +1,30 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.best&sz=128",
-        "fileHash": "sha256-ef6f4c1ee17163b402574bf80629494f53c29c254bed5593e30ce1adb7ba6541",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
+        "fileHash": "sha256-62a7c5fd1cb5cdff4458ac981e2ad47bf40ab22faea0a719ff24b75d79b1a91b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
-        "fileSize": 132716,
+        "fileSize": 132744,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "AsyaAnimeleri",
+        "description": "Asya Animeleri (asyaanimeleri.top) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/AsyaAnimeleri.cs3",
+        "name": "AsyaAnimeleri"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=atv.com.tr&sz=128",
+        "fileHash": "sha256-54e565abf02ef3765171cfffd2ba84b3a62d5081cba204113159433812a61fef",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132494,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -15,17 +35,17 @@
             "TvSeries"
         ],
         "version": 12001,
-        "internalName": "HDFilmizle",
-        "description": "HDFilmizle (hdfilmizle.best) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/HDFilmizle.cs3",
-        "name": "HDFilmizle"
+        "internalName": "ATV",
+        "description": "ATV (atv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/ATV.cs3",
+        "name": "ATV"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=128",
-        "fileHash": "sha256-3efb9b8e6cbedb4c312edb89936380c90f168c71463627edc2df84ea3b93d7d2",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
+        "fileHash": "sha256-6544e80ad6fa94da2cc11a95264235cb38166007864ef4247c4b9f27c40b9f8c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
-        "fileSize": 132674,
+        "fileSize": 132764,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -33,15 +53,172 @@
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries",
-            "Documentary",
-            "Live",
-            "Anime"
+            "TvSeries"
         ],
-        "version": 12006,
-        "internalName": "SetFilmIzle",
-        "description": "Set Film izle (setfilmizle.ltd) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/SetFilmIzle.cs3",
-        "name": "SetFilmIzle"
+        "version": 12001,
+        "internalName": "CizgiMax",
+        "description": "\u00c7izgiMax (cizgimax.online) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/CizgiMax.cs3",
+        "name": "CizgiMax"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cizgivedizi.net&sz=128",
+        "fileHash": "sha256-dc2de83d16986c0d3456e09a9ef0630e6d66eaae9d73382af4287af2e815b247",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132483,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "CizgiVeDizi",
+        "description": "\u00c7izgi ve Dizi (cizgivedizi.net) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/CizgiVeDizi.cs3",
+        "name": "CizgiVeDizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
+        "fileHash": "sha256-d61aa41b26ffd7b036b085470e336083af62955635c560bd01c6e669a7331c98",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132382,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Ddizi",
+        "description": "Ddizi (ddizi.tel) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Ddizi.cs3",
+        "name": "Ddizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizibal.org&sz=128",
+        "fileHash": "sha256-18dbd8baf1531670c4ed49ddef1ac27a00146fa8a776b0c37a9df154db00bb85",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132325,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "DiziBal",
+        "description": "DiziBal (dizibal.org) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/DiziBal.cs3",
+        "name": "DiziBal"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizibox.icu&sz=128",
+        "fileHash": "sha256-50e15535f6a7682f678ce9f494574e5676a0a4b54d029e04df3f146a8d79b77f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132346,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "DiziBox",
+        "description": "DiziBox (ddizibox.icu) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/DiziBox.cs3",
+        "name": "DiziBox"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziboxizle.com&sz=128",
+        "fileHash": "sha256-ec241fa13947ec0cbffe4512c939369b84534ffe54ccdfa3859dbd51d7d93fd3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132756,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "DiziboxIzle",
+        "description": "Dizibox \u0130zle (diziboxizle.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/DiziboxIzle.cs3",
+        "name": "DiziboxIzle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizikorea3.com&sz=128",
+        "fileHash": "sha256-e480c66d5f58a939d81f11e369bf83ac575145f2910a01176c23f1c9bd14b097",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132562,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "DiziKorea",
+        "description": "DiziKorea (dizikorea3.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/DiziKorea.cs3",
+        "name": "DiziKorea"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.la&sz=128",
+        "fileHash": "sha256-a8de5cf6686d55a70862c48556118bd6b97cd501b73333bc7087edc4473d3551",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132446,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Dizilla",
+        "description": "Dizilla (dizilla.la) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Dizilla.cs3",
+        "name": "Dizilla"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizimom.biz&sz=128",
+        "fileHash": "sha256-947886c2d0aaef9f66d49b30da8ae4f7867a6f4d84703e831017c8608878594a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132352,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "DiziMom",
+        "description": "DiziMom (ddizimom.biz) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/DiziMom.cs3",
+        "name": "DiziMom"
     }
 ]
