@@ -1,1 +1,47 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.best&sz=128",
+        "fileHash": "sha256-ef6f4c1ee17163b402574bf80629494f53c29c254bed5593e30ce1adb7ba6541",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132716,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "HDFilmizle",
+        "description": "HDFilmizle (hdfilmizle.best) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/HDFilmizle.cs3",
+        "name": "HDFilmizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=128",
+        "fileHash": "sha256-3efb9b8e6cbedb4c312edb89936380c90f168c71463627edc2df84ea3b93d7d2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 132674,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SamulVanunu"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Documentary",
+            "Live",
+            "Anime"
+        ],
+        "version": 12006,
+        "internalName": "SetFilmIzle",
+        "description": "Set Film izle (setfilmizle.ltd) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/SetFilmIzle.cs3",
+        "name": "SetFilmIzle"
+    }
+]
