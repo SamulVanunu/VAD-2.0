@@ -5,18 +5,17 @@
   "author": "SamulVanunu",
   "scrapers": [
     {
-      "id": "hdfilmizle",
-      "name": "HDFilmizle",
-      "description": "hdfilmizle.best — Pêvek ile üretildi",
+      "id": "asyaanimeleri",
+      "name": "Asya Animeleri",
+      "description": "asyaanimeleri.top — Pêvek ile üretildi",
       "version": "12.0.1",
       "author": "SamulVanunu",
       "supportedTypes": [
-        "movie",
         "tv"
       ],
-      "filename": "providers/hdfilmizle.js",
+      "filename": "providers/asyaanimeleri.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=hdfilmizle.best&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
       "contentLanguage": [
         "tr"
       ],
@@ -27,18 +26,208 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "setfilmizle",
-      "name": "Set Film izle",
-      "description": "setfilmizle.ltd — Pêvek ile üretildi",
-      "version": "12.0.6",
+      "id": "atv",
+      "name": "ATV",
+      "description": "atv.com.tr — Pêvek ile üretildi",
+      "version": "12.0.1",
       "author": "SamulVanunu",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/setfilmizle.js",
+      "filename": "providers/atv.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=atv.com.tr&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cizgimax",
+      "name": "ÇizgiMax",
+      "description": "cizgimax.online — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "SamulVanunu",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cizgimax.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cizgivedizi",
+      "name": "Çizgi ve Dizi",
+      "description": "cizgivedizi.net — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "SamulVanunu",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cizgivedizi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=cizgivedizi.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "ddizi",
+      "name": "Ddizi",
+      "description": "ddizi.tel — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "SamulVanunu",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/ddizi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "dizibal",
+      "name": "DiziBal",
+      "description": "dizibal.org — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "SamulVanunu",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizibal.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizibal.org&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "dizibox",
+      "name": "DiziBox",
+      "description": "ddizibox.icu — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "SamulVanunu",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizibox.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=ddizibox.icu&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "diziboxizle",
+      "name": "Dizibox İzle",
+      "description": "diziboxizle.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "SamulVanunu",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/diziboxizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=diziboxizle.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "dizikorea",
+      "name": "DiziKorea",
+      "description": "dizikorea3.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "SamulVanunu",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizikorea.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizikorea3.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "dizilla",
+      "name": "Dizilla",
+      "description": "dizilla.la — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "SamulVanunu",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizilla.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizilla.la&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "dizimom",
+      "name": "DiziMom",
+      "description": "ddizimom.biz — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "SamulVanunu",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizimom.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=ddizimom.biz&sz=128",
       "contentLanguage": [
         "tr"
       ],
