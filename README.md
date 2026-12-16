@@ -9,7 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/manifest.json`
 
-## Siteler (40)
+## Siteler (41)
 - 1vegamovies — https://1vegamovies.shop
 - Asya Animeleri — https://asyaanimeleri.top
 - ATV — https://www.atv.com.tr
@@ -50,6 +50,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Çizgi ve Dizi — https://cizgivedizi.net
 - ÇizgiMax — https://cizgimax.online
 - قصة عشق — https://st.3ick.xyz
+- قصة عشق 2 — https://3shq.net
 
 ## Paketler
 - TR: asyaanimeleri, atv, ddizi, dizibal, dizibox, diziboxizle, dizikorea, dizimom, fullhdfilm, fullhdfilm2
