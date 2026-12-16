@@ -135,6 +135,69 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "animesalt2",
+      "name": "Anime Salt 2",
+      "description": "animesalt.cx — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animesalt2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=animesalt.cx&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animesama",
+      "name": "Anime Sama",
+      "description": "animesama.co — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animesama.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=animesama.co&sz=128",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animesite",
+      "name": "AnimeSite",
+      "description": "animesite.fr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animesite.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=animesite.fr&sz=128",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "animessama",
       "name": "Animes-sama",
       "description": "animes-sama.su — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -148,6 +211,27 @@
       "logo": "https://www.google.com/s2/favicons?domain=animes-sama.su&sz=128",
       "contentLanguage": [
         "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animesultra",
+      "name": "Animesultra",
+      "description": "ww.animesultra.space — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animesultra.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=ww.animesultra.space&sz=128",
+      "contentLanguage": [
+        "fr"
       ],
       "formats": [
         "m3u8",

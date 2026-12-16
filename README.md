@@ -16,7 +16,11 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **Anilibria** — https://anilibria.tv
 - **انمي فور اب Anime4up** — https://animee4up.com
 - **Anime Salt** — https://animesalt.cx
+- **Anime Salt 2** — https://animesalt.cx
+- **Anime Sama** — https://animesama.co
+- **AnimeSite** — https://animesite.fr
 - **Animes-sama** — https://animes-sama.su
+- **Animesultra** — https://ww.animesultra.space
 - **Asya Animeleri** — https://asyaanimeleri.top
 - **ATV** — https://www.atv.com.tr
 - **ÇizgiMax** — https://cizgimax.online
