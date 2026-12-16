@@ -325,6 +325,69 @@
         "name": "Animoflix"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=aniworld.to&sz=128",
+        "fileHash": "sha256-8c826e3ef40443b3ba4349c741827377c3bfce47fd57edbeb7aab747f6824c34",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291442,
+        "status": 1,
+        "language": "de",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "AniWorld",
+        "description": "AniWorld (aniworld.to) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/AniWorld.cs3",
+        "name": "AniWorld"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=anizm.net&sz=128",
+        "fileHash": "sha256-35de4f66c0ad20e265d9df0ab17942658b31b9e907d3f23bdd25ad136a2e582c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291338,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Anizm",
+        "description": "Anizm (anizm.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Anizm.cs3",
+        "name": "Anizm"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=anoboy.life&sz=128",
+        "fileHash": "sha256-6b800dd5219448430b43d364fe51047565d07c146225c0431c9457e629d7e19c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291296,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "ANOBOY",
+        "description": "ANOBOY (anoboy.life) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/ANOBOY.cs3",
+        "name": "ANOBOY"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
         "fileHash": "sha256-0e56934041ab658aefe57a9279deff0d6c18a7c385f49f62e9bb1cb0046f07b0",
         "apiVersion": 1,
