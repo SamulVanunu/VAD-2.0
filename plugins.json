@@ -242,6 +242,26 @@
         "name": "AnimeWorld"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=watchanimeworld.one&sz=128",
+        "fileHash": "sha256-1e06081e1931ce77b90f2a67531741035ea548119a643baa86add54ee90da7b7",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291535,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "AnimeWorldIndia",
+        "description": "Anime World India (watchanimeworld.one) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/AnimeWorldIndia.cs3",
+        "name": "AnimeWorldIndia"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
         "fileHash": "sha256-0e56934041ab658aefe57a9279deff0d6c18a7c385f49f62e9bb1cb0046f07b0",
         "apiVersion": 1,
@@ -1558,6 +1578,26 @@
         "description": "Voiranime (voiranime.cx) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Voiranime.cs3",
         "name": "Voiranime"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=voiranime.rip&sz=128",
+        "fileHash": "sha256-7cdb371b3e32136e14aa0953d277527b4ec07272de4fa45b9dea54b462877477",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291211,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "Voiranime2",
+        "description": "Voiranime 2 (voiranime.rip) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Voiranime2.cs3",
+        "name": "Voiranime2"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
