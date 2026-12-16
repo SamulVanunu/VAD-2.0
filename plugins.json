@@ -1106,6 +1106,68 @@
         "name": "Puhutv"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=new2.pusatfilm21info.com&sz=128",
+        "fileHash": "sha256-e77dd3a1b55c1d6cf60c3c0d5599a4d99779886dd059a2d8a798d847c96679e5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291594,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "PUSATFILM21",
+        "description": "PUSATFILM21 (new2.pusatfilm21info.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/PUSATFILM21.cs3",
+        "name": "PUSATFILM21"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=rarefilmm.com&sz=128",
+        "fileHash": "sha256-6be6d926e37f2c7a155065a93693faaa95788510c5be548c597c50b7245482b9",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291328,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Rarefilmm",
+        "description": "rarefilmm (rarefilmm.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Rarefilmm.cs3",
+        "name": "Rarefilmm"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=senanimes.com&sz=128",
+        "fileHash": "sha256-4d3a6ee8a066c6c9f669afb21b47bd9be02eaafa5842f4a0ca098629e6a9c7bd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291267,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "SenAnimes",
+        "description": "SenAnimes (senanimes.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/SenAnimes.cs3",
+        "name": "SenAnimes"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=128",
         "fileHash": "sha256-b659de3c2383704b9ef00046a175dcd4b8e53dee579e638388b322f9e5560901",
         "apiVersion": 1,
@@ -1332,6 +1394,47 @@
         "description": "Superfilmizle (superfilmizle2.icu) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Superfilmizle.cs3",
         "name": "Superfilmizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=tioanime.com&sz=128",
+        "fileHash": "sha256-2e1941412022e25e73cac08a4e19a0120a00a056f62a60a708f9db4a9058a171",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291272,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "TioAnime",
+        "description": "TioAnime (tioanime.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/TioAnime.cs3",
+        "name": "TioAnime"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=topdocumentaryfilms.com&sz=128",
+        "fileHash": "sha256-212c331b35693de91f608058dd0ff03d2e08c27f2c08bb9dbe3235facebe765c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291595,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "TopDocumentaryFilms",
+        "description": "Top Documentary Films (topdocumentaryfilms.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/TopDocumentaryFilms.cs3",
+        "name": "TopDocumentaryFilms"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
