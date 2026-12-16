@@ -1143,6 +1143,71 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "pusatfilm21",
+      "name": "PUSATFILM21",
+      "description": "new2.pusatfilm21info.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/pusatfilm21.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=new2.pusatfilm21info.com&sz=128",
+      "contentLanguage": [
+        "id"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "rarefilmm",
+      "name": "rarefilmm",
+      "description": "rarefilmm.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/rarefilmm.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=rarefilmm.com&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "senanimes",
+      "name": "SenAnimes",
+      "description": "senanimes.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/senanimes.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=senanimes.com&sz=128",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "setfilmizle",
       "name": "Set Film izle",
       "description": "setfilmizle.ltd — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -1396,6 +1461,49 @@
       "logo": "https://www.google.com/s2/favicons?domain=superfilmizle2.icu&sz=128",
       "contentLanguage": [
         "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "tioanime",
+      "name": "TioAnime",
+      "description": "tioanime.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/tioanime.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=tioanime.com&sz=128",
+      "contentLanguage": [
+        "es"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "topdocumentaryfilms",
+      "name": "Top Documentary Films",
+      "description": "topdocumentaryfilms.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/topdocumentaryfilms.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=topdocumentaryfilms.com&sz=128",
+      "contentLanguage": [
+        "en"
       ],
       "formats": [
         "m3u8",

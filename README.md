@@ -63,6 +63,9 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **Nowtv** — https://www.nowtv.com.tr
 - **Pelisplushd** — https://pelisplushd.bz
 - **puhutv** — https://puhutv.com
+- **PUSATFILM21** — https://new2.pusatfilm21info.com
+- **rarefilmm** — https://rarefilmm.com
+- **SenAnimes** — https://senanimes.com
 - **Set Film izle** — https://www.setfilmizle.ltd
 - **Sezonluk Dizi izle** — https://sezonlukdizi.cc
 - **Show TV** — https://www.showtv.com.tr
@@ -75,6 +78,8 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **أنمي فينيكس** — https://anime-phoenix.com
 - **StarTv** — https://www.startv.com.tr
 - **Superfilmizle** — https://superfilmizle2.icu
+- **TioAnime** — https://tioanime.com
+- **Top Documentary Films** — https://topdocumentaryfilms.com
 - **Trdiziizle** — https://www.trdiziizle.tv
 - **TRT1** — https://www.trt1.com.tr
 - **Tv2** — https://www.tv2.com.tr
