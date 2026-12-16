@@ -1,13 +1,16 @@
 {
-  "builtAt": "2026-12-16T16:43:22.614Z",
+  "builtAt": "2026-12-16T16:50:34.102Z",
   "repo": "SamulVanunu/VAD-2.0",
-  "sites": 45,
+  "sites": 49,
   "bundles": 1,
   "cloudstreamModules": [
     "P1vegamovies",
     "P4KHDHub",
     "AflamStream",
-    "Allmovieland",
+    "Anilibria",
+    "Anime4up",
+    "AnimeSalt",
+    "AnimesSama",
     "AsyaAnimeleri",
     "ATV",
     "CizgiMax",
@@ -42,6 +45,7 @@
     "Site43784",
     "Site55229",
     "P2",
+    "Site9845",
     "StarTv",
     "Superfilmizle",
     "Trdiziizle",
@@ -51,6 +55,6 @@
     "Webteizle",
     "TRPaket"
   ],
-  "nuvioProviders": 45,
+  "nuvioProviders": 49,
   "errors": []
 }

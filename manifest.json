@@ -71,20 +71,83 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "allmovieland",
-      "name": "Allmovieland",
-      "description": "allmovieland.art — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "id": "anilibria",
+      "name": "Anilibria",
+      "description": "anilibria.tv — Pêvek ile üretildi · Pêvek ile yapılmıştır",
       "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/allmovieland.js",
+      "filename": "providers/anilibria.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=allmovieland.art&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=anilibria.tv&sz=128",
       "contentLanguage": [
         "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anime4up",
+      "name": "انمي فور اب Anime4up",
+      "description": "animee4up.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/anime4up.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=animee4up.com&sz=128",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animesalt",
+      "name": "Anime Salt",
+      "description": "animesalt.cx — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animesalt.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=animesalt.cx&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animessama",
+      "name": "Animes-sama",
+      "description": "animes-sama.su — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animessama.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=animes-sama.su&sz=128",
+      "contentLanguage": [
+        "en"
       ],
       "formats": [
         "m3u8",
@@ -814,6 +877,27 @@
       "filename": "providers/site57487.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=3shq.net&sz=128",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "site9845",
+      "name": "أنمي فينيكس",
+      "description": "anime-phoenix.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/site9845.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=anime-phoenix.com&sz=128",
       "contentLanguage": [
         "ar"
       ],

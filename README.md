@@ -13,7 +13,10 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **1vegamovies** — https://1vegamovies.shop
 - **4KHDHub** — https://4khdhub.lol
 - **aflam stream** — https://aflamstream.com
-- **Allmovieland** — https://allmovieland.art
+- **Anilibria** — https://anilibria.tv
+- **انمي فور اب Anime4up** — https://animee4up.com
+- **Anime Salt** — https://animesalt.cx
+- **Animes-sama** — https://animes-sama.su
 - **Asya Animeleri** — https://asyaanimeleri.top
 - **ATV** — https://www.atv.com.tr
 - **ÇizgiMax** — https://cizgimax.online
@@ -48,6 +51,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **افلام** — https://aflaam.com
 - **قصة عشق** — https://st.3ick.xyz
 - **قصة عشق 2** — https://3shq.net
+- **أنمي فينيكس** — https://anime-phoenix.com
 - **StarTv** — https://www.startv.com.tr
 - **Superfilmizle** — https://superfilmizle2.icu
 - **Trdiziizle** — https://www.trdiziizle.tv
