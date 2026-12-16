@@ -6,7 +6,7 @@
   "lang": "ar",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search/?q={query}",
@@ -87,7 +87,7 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": ["71stream.one"],
+    "capturedHosts": ["71stream.one", "cvt-s1.agl006.host"],
     "ajax": [],
     "prefer": [],
     "only": false,
