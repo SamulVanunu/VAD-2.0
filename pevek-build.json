@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-16T18:01:27.414Z",
+  "builtAt": "2026-12-16T18:07:34.787Z",
   "repo": "SamulVanunu/VAD-2.0",
-  "sites": 86,
+  "sites": 89,
   "bundles": 1,
   "cloudstreamModules": [
     "P1vegamovies",
@@ -24,9 +24,12 @@
     "Animoflix",
     "AniWorld",
     "Anizm",
+    "Anizm2",
     "ANOBOY",
     "AsyaAnimeleri",
     "ATV",
+    "BollyFlix",
+    "Cimanow",
     "CizgiMax",
     "CizgiVeDizi",
     "Ddizi",
@@ -92,6 +95,6 @@
     "WW1",
     "TRPaket"
   ],
-  "nuvioProviders": 86,
+  "nuvioProviders": 89,
   "errors": []
 }

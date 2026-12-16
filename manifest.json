@@ -434,6 +434,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "anizm2",
+      "name": "Anizm 2",
+      "description": "cdn.anizm.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anizm2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=cdn.anizm.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "anoboy",
       "name": "ANOBOY",
       "description": "anoboy.life — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -491,6 +513,50 @@
       "logo": "https://www.google.com/s2/favicons?domain=atv.com.tr&sz=128",
       "contentLanguage": [
         "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "bollyflix",
+      "name": "BollyFlix",
+      "description": "new2.bollyflix.tours — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/bollyflix.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=new2.bollyflix.tours&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cimanow",
+      "name": "Cimanow",
+      "description": "cimanow.cc — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cimanow.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=cimanow.cc&sz=128",
+      "contentLanguage": [
+        "ar"
       ],
       "formats": [
         "m3u8",

@@ -30,9 +30,12 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **Animoflix** — https://animoflix.to
 - **AniWorld** — https://aniworld.to
 - **Anizm** — https://anizm.net
+- **Anizm 2** — https://cdn.anizm.net
 - **ANOBOY** — https://anoboy.life
 - **Asya Animeleri** — https://asyaanimeleri.top
 - **ATV** — https://www.atv.com.tr
+- **BollyFlix** — https://new2.bollyflix.tours
+- **Cimanow** — https://cimanow.cc
 - **ÇizgiMax** — https://cizgimax.online
 - **Çizgi ve Dizi** — https://cizgivedizi.net
 - **Ddizi** — https://www.ddizi.tel
