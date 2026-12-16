@@ -6,7 +6,7 @@
   "lang": "es",
   "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/directorio?q={query}",
@@ -58,7 +58,7 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": ["mega.nz"],
+    "capturedHosts": ["mega.nz", "eu.static.mega.co.nz"],
     "ajax": [],
     "prefer": [],
     "only": false,
