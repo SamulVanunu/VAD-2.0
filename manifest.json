@@ -303,6 +303,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "animeworldindia",
+      "name": "Anime World India",
+      "description": "watchanimeworld.one — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animeworldindia.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=watchanimeworld.one&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "asyaanimeleri",
       "name": "Asya Animeleri",
       "description": "asyaanimeleri.top — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -1611,6 +1632,27 @@
       "logo": "https://www.google.com/s2/favicons?domain=voiranime.cx&sz=128",
       "contentLanguage": [
         "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "voiranime2",
+      "name": "Voiranime 2",
+      "description": "voiranime.rip — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/voiranime2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=voiranime.rip&sz=128",
+      "contentLanguage": [
+        "fr"
       ],
       "formats": [
         "m3u8",

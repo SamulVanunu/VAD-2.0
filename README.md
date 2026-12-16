@@ -24,6 +24,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **Animesultra** — https://ww.animesultra.space
 - **AnimeVOST.fr** — https://animevost.fr
 - **AnimeWorld** — https://www.animeworld.ac
+- **Anime World India** — https://watchanimeworld.one
 - **Asya Animeleri** — https://asyaanimeleri.top
 - **ATV** — https://www.atv.com.tr
 - **ÇizgiMax** — https://cizgimax.online
@@ -85,6 +86,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **Tv2** — https://www.tv2.com.tr
 - **TvDiziler.tv** — https://tvdiziler.tv
 - **Voiranime** — https://voiranime.cx
+- **Voiranime 2** — https://voiranime.rip
 - **Webteizle** — https://webteizle.info
 - **WW1** — https://ww1.asia2tv.pw
 
