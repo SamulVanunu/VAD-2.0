@@ -43,6 +43,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **Show TV** — https://www.showtv.com.tr
 - **Sinema CC** — https://sinemacc.com
 - **قصة عشق** — https://st.3ick.xyz
+- **قصة عشق 2** — https://3shq.net
 - **StarTv** — https://www.startv.com.tr
 - **Superfilmizle** — https://superfilmizle2.icu
 - **Trdiziizle** — https://www.trdiziizle.tv

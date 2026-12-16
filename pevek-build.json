@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-16T16:35:59.139Z",
+  "builtAt": "2026-12-16T16:37:00.029Z",
   "repo": "SamulVanunu/VAD-2.0",
-  "sites": 40,
+  "sites": 41,
   "bundles": 1,
   "cloudstreamModules": [
     "P1vegamovies",
@@ -37,6 +37,7 @@
     "ShowTV",
     "SinemaCC",
     "Site55229",
+    "P2",
     "StarTv",
     "Superfilmizle",
     "Trdiziizle",
@@ -46,6 +47,6 @@
     "Webteizle",
     "TRPaket"
   ],
-  "nuvioProviders": 40,
+  "nuvioProviders": 41,
   "errors": []
 }

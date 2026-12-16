@@ -630,7 +630,7 @@
       "id": "sezonlukdiziizle",
       "name": "Sezonluk Dizi izle",
       "description": "sezonlukdizi.cc — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.1",
+      "version": "23.0.2",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
@@ -703,6 +703,28 @@
       "filename": "providers/site55229.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=st.3ick.xyz&sz=128",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "site57487",
+      "name": "قصة عشق 2",
+      "description": "3shq.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/site57487.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=3shq.net&sz=128",
       "contentLanguage": [
         "ar"
       ],
