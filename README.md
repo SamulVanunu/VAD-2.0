@@ -28,6 +28,9 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **AnimeWorld** — https://www.animeworld.ac
 - **Anime World India** — https://watchanimeworld.one
 - **Animoflix** — https://animoflix.to
+- **AniWorld** — https://aniworld.to
+- **Anizm** — https://anizm.net
+- **ANOBOY** — https://anoboy.life
 - **Asya Animeleri** — https://asyaanimeleri.top
 - **ATV** — https://www.atv.com.tr
 - **ÇizgiMax** — https://cizgimax.online

@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-16T17:51:34.391Z",
+  "builtAt": "2026-12-16T18:01:27.414Z",
   "repo": "SamulVanunu/VAD-2.0",
-  "sites": 83,
+  "sites": 86,
   "bundles": 1,
   "cloudstreamModules": [
     "P1vegamovies",
@@ -22,6 +22,9 @@
     "AnimeWorld",
     "AnimeWorldIndia",
     "Animoflix",
+    "AniWorld",
+    "Anizm",
+    "ANOBOY",
     "AsyaAnimeleri",
     "ATV",
     "CizgiMax",
@@ -89,6 +92,6 @@
     "WW1",
     "TRPaket"
   ],
-  "nuvioProviders": 83,
+  "nuvioProviders": 86,
   "errors": []
 }

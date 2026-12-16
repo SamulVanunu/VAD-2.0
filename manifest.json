@@ -390,6 +390,72 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "aniworld",
+      "name": "AniWorld",
+      "description": "aniworld.to — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/aniworld.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=aniworld.to&sz=128",
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anizm",
+      "name": "Anizm",
+      "description": "anizm.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anizm.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=anizm.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anoboy",
+      "name": "ANOBOY",
+      "description": "anoboy.life — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anoboy.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=anoboy.life&sz=128",
+      "contentLanguage": [
+        "id"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "asyaanimeleri",
       "name": "Asya Animeleri",
       "description": "asyaanimeleri.top — Pêvek ile üretildi · Pêvek ile yapılmıştır",
