@@ -12,6 +12,8 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 ## Siteler
 - **1vegamovies** — https://1vegamovies.shop
 - **4KHDHub** — https://4khdhub.lol
+- **aflam stream** — https://aflamstream.com
+- **Allmovieland** — https://allmovieland.art
 - **Asya Animeleri** — https://asyaanimeleri.top
 - **ATV** — https://www.atv.com.tr
 - **ÇizgiMax** — https://cizgimax.online
