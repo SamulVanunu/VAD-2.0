@@ -15,12 +15,15 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **aflam stream** — https://aflamstream.com
 - **Anilibria** — https://anilibria.tv
 - **انمي فور اب Anime4up** — https://animee4up.com
+- **Animerco** — https://jet.animerco.org
 - **Anime Salt** — https://animesalt.cx
 - **Anime Salt 2** — https://animesalt.cx
 - **Anime Sama** — https://animesama.co
 - **AnimeSite** — https://animesite.fr
 - **Animes-sama** — https://animes-sama.su
 - **Animesultra** — https://ww.animesultra.space
+- **AnimeVOST.fr** — https://animevost.fr
+- **AnimeWorld** — https://www.animeworld.ac
 - **Asya Animeleri** — https://asyaanimeleri.top
 - **ATV** — https://www.atv.com.tr
 - **ÇizgiMax** — https://cizgimax.online
@@ -37,6 +40,11 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **diziwatch 2** — https://diziwatch.org
 - **Diziyou** — https://diziyou.net
 - **Diziyou 2** — https://www.diziyou.love
+- **Filmizyon -** — https://www.filmizyon.net
+- **Filmmodu** — https://filmmodu.cafe
+- **Filmmodu 2** — https://www.filmmodu.one
+- **Filmpalast** — https://filmpalast.to
+- **FullAnime** — https://www.fullanime.fr
 - **Full HD Film** — https://fullhdfilm.org
 - **Full HD Film** — https://www.4kdizi.com
 - **FullHDFilmizlesene** — https://www.fullhdfilmizlesene.now
@@ -52,6 +60,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **Show TV** — https://www.showtv.com.tr
 - **Sinema CC** — https://sinemacc.com
 - **فايف تي في** — https://5tv.rest
+- **سيما كلوب** — https://w.cimacub.com
 - **افلام** — https://aflaam.com
 - **قصة عشق** — https://st.3ick.xyz
 - **قصة عشق 2** — https://3shq.net
@@ -63,6 +72,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **Tv2** — https://www.tv2.com.tr
 - **TvDiziler.tv** — https://tvdiziler.tv
 - **Webteizle** — https://webteizle.info
+- **WW1** — https://ww1.asia2tv.pw
 
 ## Paketler
 - **TR**: asyaanimeleri, atv, ddizi, dizibal, dizibox, diziboxizle, dizikorea, dizimom, fullhdfilm, fullhdfilm2

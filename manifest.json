@@ -114,6 +114,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "animerco",
+      "name": "Animerco",
+      "description": "jet.animerco.org — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animerco.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=jet.animerco.org&sz=128",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "animesalt",
       "name": "Anime Salt",
       "description": "animesalt.cx — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -232,6 +253,48 @@
       "logo": "https://www.google.com/s2/favicons?domain=ww.animesultra.space&sz=128",
       "contentLanguage": [
         "fr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animevostfr",
+      "name": "AnimeVOST.fr",
+      "description": "animevost.fr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animevostfr.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=animevost.fr&sz=128",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animeworld",
+      "name": "AnimeWorld",
+      "description": "animeworld.ac — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/animeworld.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=animeworld.ac&sz=128",
+      "contentLanguage": [
+        "it"
       ],
       "formats": [
         "m3u8",
@@ -578,6 +641,115 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "filmizyon",
+      "name": "Filmizyon -",
+      "description": "filmizyon.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmizyon.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmizyon.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmmodu",
+      "name": "Filmmodu",
+      "description": "filmmodu.cafe — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmmodu.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmmodu.cafe&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmmodu2",
+      "name": "Filmmodu 2",
+      "description": "filmmodu.one — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmmodu2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmmodu.one&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmpalast",
+      "name": "Filmpalast",
+      "description": "filmpalast.to — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmpalast.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmpalast.to&sz=128",
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "fullanime",
+      "name": "FullAnime",
+      "description": "fullanime.fr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/fullanime.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fullanime.fr&sz=128",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "fullhdfilm",
       "name": "Full HD Film",
       "description": "fullhdfilm.org — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -905,6 +1077,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "site31624",
+      "name": "سيما كلوب",
+      "description": "w.cimacub.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/site31624.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=w.cimacub.com&sz=128",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "site43784",
       "name": "افلام",
       "description": "aflaam.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -1136,6 +1330,28 @@
       "logo": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
       "contentLanguage": [
         "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "ww1",
+      "name": "WW1",
+      "description": "ww1.asia2tv.pw — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/ww1.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=ww1.asia2tv.pw&sz=128",
+      "contentLanguage": [
+        "ar"
       ],
       "formats": [
         "m3u8",
