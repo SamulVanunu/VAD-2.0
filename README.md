@@ -11,6 +11,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 
 ## Siteler
 - **1vegamovies** — https://1vegamovies.shop
+- **4KHDHub** — https://4khdhub.lol
 - **Asya Animeleri** — https://asyaanimeleri.top
 - **ATV** — https://www.atv.com.tr
 - **ÇizgiMax** — https://cizgimax.online
@@ -22,7 +23,6 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **DiziBox 2** — https://ddizibox.icu
 - **Dizibox İzle** — https://diziboxizle.com
 - **DiziKorea** — https://dizikorea3.com
-- **Dizilla** — https://dizilla.la
 - **DiziMom** — https://ddizimom.biz
 - **diziwatch** — https://diziwatch.app
 - **diziwatch 2** — https://diziwatch.org
@@ -42,6 +42,8 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **Sezonluk Dizi izle** — https://sezonlukdizi.cc
 - **Show TV** — https://www.showtv.com.tr
 - **Sinema CC** — https://sinemacc.com
+- **فايف تي في** — https://5tv.rest
+- **افلام** — https://aflaam.com
 - **قصة عشق** — https://st.3ick.xyz
 - **قصة عشق 2** — https://3shq.net
 - **StarTv** — https://www.startv.com.tr

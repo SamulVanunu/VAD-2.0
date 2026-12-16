@@ -8,7 +8,7 @@
       "id": "1vegamovies",
       "name": "1vegamovies",
       "description": "1vegamovies.shop — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.1",
+      "version": "23.0.2",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "movie",
@@ -17,6 +17,28 @@
       "filename": "providers/1vegamovies.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=1vegamovies.shop&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "4khdhub",
+      "name": "4KHDHub",
+      "description": "4khdhub.lol — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/4khdhub.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=4khdhub.lol&sz=128",
       "contentLanguage": [
         "en"
       ],
@@ -250,27 +272,6 @@
       "filename": "providers/dizikorea.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=dizikorea3.com&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "dizilla",
-      "name": "Dizilla",
-      "description": "dizilla.la — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.1",
-      "author": "SAMUELVANUNU",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/dizilla.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=dizilla.la&sz=128",
       "contentLanguage": [
         "tr"
       ],
@@ -683,6 +684,50 @@
       "logo": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
       "contentLanguage": [
         "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "site14534",
+      "name": "فايف تي في",
+      "description": "5tv.rest — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/site14534.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=5tv.rest&sz=128",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "site43784",
+      "name": "افلام",
+      "description": "aflaam.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/site43784.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=aflaam.com&sz=128",
+      "contentLanguage": [
+        "ar"
       ],
       "formats": [
         "m3u8",
