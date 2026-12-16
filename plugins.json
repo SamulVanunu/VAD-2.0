@@ -793,6 +793,27 @@
         "name": "Hdfilmcehennemi3"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmdelisi1.com&sz=128",
+        "fileHash": "sha256-671d25738e8d131fcb1144b7cecc17a78824f9d7fb792330ba93f5ef36f2298f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291502,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "HDFilmDelisi",
+        "description": "HDFilmDelisi (hdfilmdelisi1.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/HDFilmDelisi.cs3",
+        "name": "HDFilmDelisi"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.eu&sz=128",
         "fileHash": "sha256-3eeb6a102dd6fa20ad7cb761a1e3af80271a4dd239d669410a4b17ab61d68b10",
         "apiVersion": 1,
@@ -835,6 +856,67 @@
         "name": "KanalD"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=128",
+        "fileHash": "sha256-ba6635d1c9a0e4d9989b58960aaa12eb6d41c994d19c25baf2846906abe78dff",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291383,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "KultFilmler",
+        "description": "K\u00fclt Filmler (kultfilmler.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/KultFilmler.cs3",
+        "name": "KultFilmler"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=v9.kuramanime.blog&sz=128",
+        "fileHash": "sha256-b49ec4859642339ee84aa16741d2f6afb3a0bc994054440df70ebdbe4165b935",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291396,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Kuramanime",
+        "description": "Kuramanime (v9.kuramanime.blog) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Kuramanime.cs3",
+        "name": "Kuramanime"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=latanime.org&sz=128",
+        "fileHash": "sha256-8992dc724950f401ba793d7852124c67df9e09a31036672ccd7cbafcf75bc648",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291002,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "Latanime",
+        "description": "Latanime (latanime.org) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Latanime.cs3",
+        "name": "Latanime"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=liderfilmizle.vip&sz=128",
         "fileHash": "sha256-b72a0597e8834beb624fc2973f2010693194099e570cb892d13f038e668e002b",
         "apiVersion": 1,
@@ -854,6 +936,48 @@
         "description": "L\u0130DERF\u0130LM (liderfilmizle.vip) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/LIDERFILM.cs3",
         "name": "LIDERFILM"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=movierulztvv.me&sz=128",
+        "fileHash": "sha256-0d01973b3d3020d738d84ee8138377b66b9e7dea64d39b93c25108c9f9743e52",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291520,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "MovieRulz",
+        "description": "MovieRulz (movierulztvv.me) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/MovieRulz.cs3",
+        "name": "MovieRulz"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=myseed.sbs&sz=128",
+        "fileHash": "sha256-a0013902fec693587213285e5ab55b8831b4e2edae3995f77e42360af42ba901",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291292,
+        "status": 1,
+        "language": "ar",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "MySeed",
+        "description": "MySeed (myseed.sbs) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/MySeed.cs3",
+        "name": "MySeed"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=nowtv.com.tr&sz=128",
@@ -938,6 +1062,48 @@
         "description": "4KHDHub (4khdhub.lol) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/P4KHDHub.cs3",
         "name": "P4KHDHub"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=pelisplushd.bz&sz=128",
+        "fileHash": "sha256-c40ac9cfd5937d8a7da05d43c6df2397a7b43a445d9662e1d13f88bb81a2390d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291711,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "Pelisplushd",
+        "description": "Pelisplushd (pelisplushd.bz) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Pelisplushd.cs3",
+        "name": "Pelisplushd"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=puhutv.com&sz=128",
+        "fileHash": "sha256-228db7546bcc545ac4dd0432e7b0ca59a7f6eeff86bc578f0f31385e2c8d57a5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291365,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Puhutv",
+        "description": "puhutv (puhutv.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Puhutv.cs3",
+        "name": "Puhutv"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=128",
