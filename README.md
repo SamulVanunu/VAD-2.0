@@ -9,7 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/manifest.json`
 
-## Siteler (86)
+## Siteler (89)
 - 1vegamovies — https://1vegamovies.shop
 - 4KHDHub — https://4khdhub.lol
 - aflam stream — https://aflamstream.com
@@ -29,9 +29,12 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Animoflix — https://animoflix.to
 - AniWorld — https://aniworld.to
 - Anizm — https://anizm.net
+- Anizm 2 — https://cdn.anizm.net
 - ANOBOY — https://anoboy.life
 - Asya Animeleri — https://asyaanimeleri.top
 - ATV — https://www.atv.com.tr
+- BollyFlix — https://new2.bollyflix.tours
+- Cimanow — https://cimanow.cc
 - Ddizi — https://www.ddizi.tel
 - DiziBal — https://dizibal.org
 - DiziBox — https://ddizibox.icu
