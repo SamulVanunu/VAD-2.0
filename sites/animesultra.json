@@ -6,7 +6,7 @@
   "lang": "fr",
   "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/catalog?search={query}",
@@ -72,7 +72,11 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": ["prx-1560-ant-t.vmpx.online"],
+    "capturedHosts": [
+      "prx-1560-ant-t.vmpx.online",
+      "prx-1590-for.vmptp.online",
+      "ansembed.net"
+    ],
     "ajax": [],
     "prefer": [],
     "only": false,
