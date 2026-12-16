@@ -9,7 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/manifest.json`
 
-## Siteler (53)
+## Siteler (63)
 - 1vegamovies — https://1vegamovies.shop
 - 4KHDHub — https://4khdhub.lol
 - aflam stream — https://aflamstream.com
@@ -17,9 +17,12 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Anime Salt — https://animesalt.cx
 - Anime Salt 2 — https://animesalt.cx
 - Anime Sama — https://animesama.co
+- Animerco — https://jet.animerco.org
 - Animes-sama — https://animes-sama.su
 - AnimeSite — https://animesite.fr
 - Animesultra — https://ww.animesultra.space
+- AnimeVOST.fr — https://animevost.fr
+- AnimeWorld — https://www.animeworld.ac
 - Asya Animeleri — https://asyaanimeleri.top
 - ATV — https://www.atv.com.tr
 - Ddizi — https://www.ddizi.tel
@@ -34,8 +37,13 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - diziwatch 2 — https://diziwatch.org
 - Diziyou — https://diziyou.net
 - Diziyou 2 — https://www.diziyou.love
+- Filmizyon - — https://www.filmizyon.net
+- Filmmodu — https://filmmodu.cafe
+- Filmmodu 2 — https://www.filmmodu.one
+- Filmpalast — https://filmpalast.to
 - Full HD Film — https://fullhdfilm.org
 - Full HD Film — https://www.4kdizi.com
+- FullAnime — https://www.fullanime.fr
 - FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
 - HDFilmcehennemi — https://www.hdfilmcehennemi.land
 - Hdfilmcehennemi 2 — https://www.hdfilmcehennemi.nl
@@ -55,11 +63,13 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Tv2 — https://www.tv2.com.tr
 - TvDiziler.tv — https://tvdiziler.tv
 - Webteizle — https://webteizle.info
+- WW1 — https://ww1.asia2tv.pw
 - Çizgi ve Dizi — https://cizgivedizi.net
 - ÇizgiMax — https://cizgimax.online
 - أنمي فينيكس — https://anime-phoenix.com
 - افلام — https://aflaam.com
 - انمي فور اب Anime4up — https://animee4up.com
+- سيما كلوب — https://w.cimacub.com
 - فايف تي في — https://5tv.rest
 - قصة عشق — https://st.3ick.xyz
 - قصة عشق 2 — https://3shq.net
