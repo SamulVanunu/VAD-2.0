@@ -9,7 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/manifest.json`
 
-## Siteler (77)
+## Siteler (79)
 - 1vegamovies — https://1vegamovies.shop
 - 4KHDHub — https://4khdhub.lol
 - aflam stream — https://aflamstream.com
@@ -17,6 +17,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Anime Salt — https://animesalt.cx
 - Anime Salt 2 — https://animesalt.cx
 - Anime Sama — https://animesama.co
+- Anime World India — https://watchanimeworld.one
 - Animerco — https://jet.animerco.org
 - Animes-sama — https://animes-sama.su
 - AnimeSite — https://animesite.fr
@@ -76,6 +77,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Tv2 — https://www.tv2.com.tr
 - TvDiziler.tv — https://tvdiziler.tv
 - Voiranime — https://voiranime.cx
+- Voiranime 2 — https://voiranime.rip
 - Webteizle — https://webteizle.info
 - WW1 — https://ww1.asia2tv.pw
 - Çizgi ve Dizi — https://cizgivedizi.net
