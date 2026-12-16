@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "id": "dizilla",
-  "name": "Dizilla",
-  "mainUrl": "https://dizilla.la",
-  "lang": "tr",
-  "types": ["TvSeries"],
+  "id": "4khdhub",
+  "name": "4KHDHub",
+  "mainUrl": "https://4khdhub.lol",
+  "lang": "en",
+  "types": ["Movie", "TvSeries"],
   "iconUrl": "",
   "version": 1,
   "headers": {},
   "search": {
-    "url": "{mainUrl}/ara?q={query}",
+    "url": "{mainUrl}/?s={query}",
     "method": "GET",
     "body": null,
-    "item": "a.pcard",
-    "title": "span.mvk-t@text || a@text || @text",
-    "href": "a@href",
+    "item": "div.card-grid > a",
+    "title": "img@alt || h3@text || [class*=title]@text",
+    "href": "@href",
     "poster": "img@src",
     "year": null,
     "base": null,
@@ -25,13 +25,48 @@
   "mainPage": [
     {
       "name": "Son Eklenenler",
-      "url": "{mainUrl}/",
-      "item": "div.mnw-row.nosb > div"
+      "url": "{mainUrl}/page/{page}/",
+      "item": null
     },
     {
-      "name": "Arşiv",
-      "url": "{mainUrl}/ne-izlesem",
-      "item": "ul.pgrid > li"
+      "name": "Latest Movies",
+      "url": "{mainUrl}/category/movies/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Hindi Movies",
+      "url": "{mainUrl}/category/hindi-movies/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "English Movies",
+      "url": "{mainUrl}/category/english-movies/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Latest Episodes",
+      "url": "{mainUrl}/category/series/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Korean",
+      "url": "{mainUrl}/category/korean-series/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Drama",
+      "url": "{mainUrl}/category/drama-series/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Hindi Series",
+      "url": "{mainUrl}/category/hindi-series/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "English Series",
+      "url": "{mainUrl}/category/english-series/page/{page}/",
+      "item": null
     }
   ],
   "load": {
@@ -48,8 +83,8 @@
     "background": null,
     "url": null,
     "recommendations": {
-      "item": "a.pcard",
-      "title": "a@text || @text",
+      "item": "div.card-grid-small > a",
+      "title": "img@alt || h3@text || [class*=title]@text",
       "href": "@href",
       "poster": "img@src"
     }
