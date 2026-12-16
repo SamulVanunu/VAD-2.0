@@ -367,6 +367,27 @@
         "name": "Anizm"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cdn.anizm.net&sz=128",
+        "fileHash": "sha256-66814376d10139032839d4e2ce9ae4e71d712e475894f7a9576669a0fd8b007c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291412,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Anizm2",
+        "description": "Anizm 2 (cdn.anizm.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Anizm2.cs3",
+        "name": "Anizm2"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=anoboy.life&sz=128",
         "fileHash": "sha256-6b800dd5219448430b43d364fe51047565d07c146225c0431c9457e629d7e19c",
         "apiVersion": 1,
@@ -427,6 +448,48 @@
         "description": "ATV (atv.com.tr) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/ATV.cs3",
         "name": "ATV"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=new2.bollyflix.tours&sz=128",
+        "fileHash": "sha256-39de9653e848f337a037e46a9bb67f88c3f046c9c82f3a3abfcaefddb88d1b29",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291468,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "BollyFlix",
+        "description": "BollyFlix (new2.bollyflix.tours) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/BollyFlix.cs3",
+        "name": "BollyFlix"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cimanow.cc&sz=128",
+        "fileHash": "sha256-ba47dd446ef21f3b5ee3837db0d49619c11b423bf8a7fde0e78cfcbeb7154aa3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291221,
+        "status": 1,
+        "language": "ar",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Cimanow",
+        "description": "Cimanow (cimanow.cc) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Cimanow.cs3",
+        "name": "Cimanow"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
