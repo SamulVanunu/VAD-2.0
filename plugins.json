@@ -21,6 +21,27 @@
         "name": "AflamStream"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=anikoto.cz&sz=128",
+        "fileHash": "sha256-3ab931acd9339cfc1b0194a0dfa3924e49600c6a642c4baf7ebdfdefe3ce76b1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291138,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Anikoto",
+        "description": "Anikoto (anikoto.cz) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Anikoto.cs3",
+        "name": "Anikoto"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=anilibria.tv&sz=128",
         "fileHash": "sha256-3fb77fa6925b844ff60297c494b8ab36c408ea0835d61c77b92462dbb12f9acd",
         "apiVersion": 1,
@@ -222,6 +243,27 @@
         "name": "AnimeVOSTFr"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animevostfr.org&sz=128",
+        "fileHash": "sha256-9c10d14084f2402435b11ae5fb27b0bca151fb3872e1184fa4e2ab88141712dc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291127,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "Animevostfr2",
+        "description": "Animevostfr (animevostfr.org) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Animevostfr2.cs3",
+        "name": "Animevostfr2"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=animeworld.ac&sz=128",
         "fileHash": "sha256-1f0c59d5796e7844be4f6d3b8a1aec3e2bde67d1316c4f0f10775ecfb513a249",
         "apiVersion": 1,
@@ -260,6 +302,27 @@
         "description": "Anime World India (watchanimeworld.one) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/AnimeWorldIndia.cs3",
         "name": "AnimeWorldIndia"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animoflix.to&sz=128",
+        "fileHash": "sha256-2e7b0ddd48f7e2ed5930b99a80aeba66f54488f90f5c411b57f0c007e3cb65f2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291136,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Animoflix",
+        "description": "Animoflix (animoflix.to) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Animoflix.cs3",
+        "name": "Animoflix"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
@@ -1166,6 +1229,27 @@
         "description": "rarefilmm (rarefilmm.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Rarefilmm.cs3",
         "name": "Rarefilmm"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
+        "fileHash": "sha256-d9c4577bde7d1d70132cb8a397eb476d41473ee2f70c34aadef091c0ecf9a87a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291217,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Selcukflix",
+        "description": "Selcukflix (selcukflix.app) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Selcukflix.cs3",
+        "name": "Selcukflix"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=senanimes.com&sz=128",
