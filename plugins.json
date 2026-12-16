@@ -82,6 +82,66 @@
         "name": "AnimeSalt"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animesalt.cx&sz=128",
+        "fileHash": "sha256-bee4b00a3fa9f496d72396b9f86fadd467cc1e87c3737239bd472447b31c2490",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291378,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "AnimeSalt2",
+        "description": "Anime Salt 2 (animesalt.cx) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/AnimeSalt2.cs3",
+        "name": "AnimeSalt2"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animesama.co&sz=128",
+        "fileHash": "sha256-07996dca65ebb09c7f5f583e290f8a9e5701e1a9d060a4efc3a709718ce1225b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291436,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "AnimeSama",
+        "description": "Anime Sama (animesama.co) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/AnimeSama.cs3",
+        "name": "AnimeSama"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animesite.fr&sz=128",
+        "fileHash": "sha256-bbebec35ffd9f0b2885a0425509fffffd52a3a4a5353a31bc64a18dc16d98e92",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291243,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "AnimeSite",
+        "description": "AnimeSite (animesite.fr) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/AnimeSite.cs3",
+        "name": "AnimeSite"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=animes-sama.su&sz=128",
         "fileHash": "sha256-f0c9fd0b0fdfcbb1d784f38034fec3c11fab760372fefe474a1ae9e7ee76365f",
         "apiVersion": 1,
@@ -100,6 +160,26 @@
         "description": "Animes-sama (animes-sama.su) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/AnimesSama.cs3",
         "name": "AnimesSama"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ww.animesultra.space&sz=128",
+        "fileHash": "sha256-6c2b762b47818d26fa656f547d54b468d645f6a7696cf446db73022d6ff5c891",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291525,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "Animesultra",
+        "description": "Animesultra (ww.animesultra.space) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Animesultra.cs3",
+        "name": "Animesultra"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
