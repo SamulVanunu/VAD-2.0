@@ -9,7 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/manifest.json`
 
-## Siteler (41)
+## Siteler (43)
 - 1vegamovies — https://1vegamovies.shop
 - 4KHDHub — https://4khdhub.lol
 - Asya Animeleri — https://asyaanimeleri.top
@@ -21,6 +21,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - DiziBox 2 — https://ddizibox.icu
 - Dizibox İzle — https://diziboxizle.com
 - DiziKorea — https://dizikorea3.com
+- Dizilla — https://dizilla.la
 - DiziMom — https://ddizimom.biz
 - diziwatch — https://diziwatch.app
 - diziwatch 2 — https://diziwatch.org
@@ -49,6 +50,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Webteizle — https://webteizle.info
 - Çizgi ve Dizi — https://cizgivedizi.net
 - ÇizgiMax — https://cizgimax.online
+- فايف تي في — https://5tv.rest
 - قصة عشق — https://st.3ick.xyz
 - قصة عشق 2 — https://3shq.net
 
