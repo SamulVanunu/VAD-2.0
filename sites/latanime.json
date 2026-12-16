@@ -6,7 +6,7 @@
   "lang": "es",
   "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/buscar?q={query}",
@@ -63,7 +63,7 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": ["fonts.googleapis.com"],
     "ajax": [],
     "prefer": [],
     "only": false,

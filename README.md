@@ -9,7 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/manifest.json`
 
-## Siteler (72)
+## Siteler (71)
 - 1vegamovies — https://1vegamovies.shop
 - 4KHDHub — https://4khdhub.lol
 - aflam stream — https://aflamstream.com
@@ -58,7 +58,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - MovieRulz — https://movierulztvv.me
 - MySeed — https://myseed.sbs
 - Nowtv — https://www.nowtv.com.tr
-- OK.ru — https://ok.ru
 - Pelisplushd — https://pelisplushd.bz
 - puhutv — https://puhutv.com
 - Set Film izle — https://www.setfilmizle.ltd
