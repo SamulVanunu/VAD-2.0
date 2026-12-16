@@ -1540,6 +1540,26 @@
         "name": "TvDizilerTv"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=voiranime.cx&sz=128",
+        "fileHash": "sha256-c7a0e118d703c05d6945fcc5cb06e31c1e330a650ab476ec952e36d14bc3dff4",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291497,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "Voiranime",
+        "description": "Voiranime (voiranime.cx) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Voiranime.cs3",
+        "name": "Voiranime"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
         "fileHash": "sha256-f9eeee8cfe52916cbd018b3554b73cd7d392d1cc620cc342ed4ce5479371a271",
         "apiVersion": 1,
