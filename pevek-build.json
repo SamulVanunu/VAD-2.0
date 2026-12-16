@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-16T17:20:43.836Z",
+  "builtAt": "2026-12-16T17:24:17.224Z",
   "repo": "SamulVanunu/VAD-2.0",
-  "sites": 76,
+  "sites": 77,
   "bundles": 1,
   "cloudstreamModules": [
     "P1vegamovies",
@@ -78,10 +78,11 @@
     "TRT1",
     "Tv2",
     "TvDizilerTv",
+    "Voiranime",
     "Webteizle",
     "WW1",
     "TRPaket"
   ],
-  "nuvioProviders": 76,
+  "nuvioProviders": 77,
   "errors": []
 }

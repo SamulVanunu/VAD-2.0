@@ -84,6 +84,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **TRT1** — https://www.trt1.com.tr
 - **Tv2** — https://www.tv2.com.tr
 - **TvDiziler.tv** — https://tvdiziler.tv
+- **Voiranime** — https://voiranime.cx
 - **Webteizle** — https://webteizle.info
 - **WW1** — https://ww1.asia2tv.pw
 
