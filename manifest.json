@@ -71,6 +71,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "anikoto",
+      "name": "Anikoto",
+      "description": "anikoto.cz — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anikoto.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=anikoto.cz&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "anilibria",
       "name": "Anilibria",
       "description": "anilibria.tv — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -282,6 +304,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "animevostfr2",
+      "name": "Animevostfr",
+      "description": "animevostfr.org — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animevostfr2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=animevostfr.org&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "animeworld",
       "name": "AnimeWorld",
       "description": "animeworld.ac — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -316,6 +360,28 @@
       "logo": "https://www.google.com/s2/favicons?domain=watchanimeworld.one&sz=128",
       "contentLanguage": [
         "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animoflix",
+      "name": "Animoflix",
+      "description": "animoflix.to — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animoflix.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=animoflix.to&sz=128",
+      "contentLanguage": [
+        "fr"
       ],
       "formats": [
         "m3u8",
@@ -1200,6 +1266,28 @@
       "logo": "https://www.google.com/s2/favicons?domain=rarefilmm.com&sz=128",
       "contentLanguage": [
         "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "selcukflix",
+      "name": "Selcukflix",
+      "description": "selcukflix.app — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/selcukflix.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
+      "contentLanguage": [
+        "tr"
       ],
       "formats": [
         "m3u8",

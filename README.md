@@ -13,6 +13,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **1vegamovies** — https://1vegamovies.shop
 - **4KHDHub** — https://4khdhub.lol
 - **aflam stream** — https://aflamstream.com
+- **Anikoto** — https://anikoto.cz
 - **Anilibria** — https://anilibria.tv
 - **انمي فور اب Anime4up** — https://animee4up.com
 - **Animerco** — https://jet.animerco.org
@@ -23,8 +24,10 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **Animes-sama** — https://animes-sama.su
 - **Animesultra** — https://ww.animesultra.space
 - **AnimeVOST.fr** — https://animevost.fr
+- **Animevostfr** — https://animevostfr.org
 - **AnimeWorld** — https://www.animeworld.ac
 - **Anime World India** — https://watchanimeworld.one
+- **Animoflix** — https://animoflix.to
 - **Asya Animeleri** — https://asyaanimeleri.top
 - **ATV** — https://www.atv.com.tr
 - **ÇizgiMax** — https://cizgimax.online
@@ -66,6 +69,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **puhutv** — https://puhutv.com
 - **PUSATFILM21** — https://new2.pusatfilm21info.com
 - **rarefilmm** — https://rarefilmm.com
+- **Selcukflix** — https://selcukflix.app
 - **SenAnimes** — https://senanimes.com
 - **Set Film izle** — https://www.setfilmizle.ltd
 - **Sezonluk Dizi izle** — https://sezonlukdizi.cc

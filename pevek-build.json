@@ -1,12 +1,13 @@
 {
-  "builtAt": "2026-12-16T17:33:29.099Z",
+  "builtAt": "2026-12-16T17:51:34.391Z",
   "repo": "SamulVanunu/VAD-2.0",
-  "sites": 79,
+  "sites": 83,
   "bundles": 1,
   "cloudstreamModules": [
     "P1vegamovies",
     "P4KHDHub",
     "AflamStream",
+    "Anikoto",
     "Anilibria",
     "Anime4up",
     "Animerco",
@@ -17,8 +18,10 @@
     "AnimesSama",
     "Animesultra",
     "AnimeVOSTFr",
+    "Animevostfr2",
     "AnimeWorld",
     "AnimeWorldIndia",
+    "Animoflix",
     "AsyaAnimeleri",
     "ATV",
     "CizgiMax",
@@ -60,6 +63,7 @@
     "Puhutv",
     "PUSATFILM21",
     "Rarefilmm",
+    "Selcukflix",
     "SenAnimes",
     "SetFilmIzle",
     "SezonlukDiziIzle",
@@ -85,6 +89,6 @@
     "WW1",
     "TRPaket"
   ],
-  "nuvioProviders": 79,
+  "nuvioProviders": 83,
   "errors": []
 }
