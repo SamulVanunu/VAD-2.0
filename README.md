@@ -9,7 +9,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/manifest.json`
 
-## Siteler (63)
+## Siteler (72)
 - 1vegamovies — https://1vegamovies.shop
 - 4KHDHub — https://4khdhub.lol
 - aflam stream — https://aflamstream.com
@@ -48,10 +48,19 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - HDFilmcehennemi — https://www.hdfilmcehennemi.land
 - Hdfilmcehennemi 2 — https://www.hdfilmcehennemi.nl
 - hdfilmcehennemi 3 — https://hdfilmcehennemiv9.com
+- HDFilmDelisi — https://hdfilmdelisi1.com
 - JetFilmizle — https://jetfilmizle.eu
 - Kanal D — https://www.kanald.com.tr
+- Kuramanime — https://v9.kuramanime.blog
+- Kült Filmler — https://kultfilmler.net
+- Latanime — https://latanime.org
 - LİDERFİLM — https://liderfilmizle.vip
+- MovieRulz — https://movierulztvv.me
+- MySeed — https://myseed.sbs
 - Nowtv — https://www.nowtv.com.tr
+- OK.ru — https://ok.ru
+- Pelisplushd — https://pelisplushd.bz
+- puhutv — https://puhutv.com
 - Set Film izle — https://www.setfilmizle.ltd
 - Sezonluk Dizi izle — https://sezonlukdizi.cc
 - Show TV — https://www.showtv.com.tr
