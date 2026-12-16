@@ -9,11 +9,10 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/manifest.json`
 
-## Siteler (49)
+## Siteler (48)
 - 1vegamovies — https://1vegamovies.shop
 - 4KHDHub — https://4khdhub.lol
 - aflam stream — https://aflamstream.com
-- Allmovieland — https://allmovieland.art
 - Anilibria — https://anilibria.tv
 - Animes-sama — https://animes-sama.su
 - Asya Animeleri — https://asyaanimeleri.top
