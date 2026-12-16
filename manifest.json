@@ -1,14 +1,36 @@
 {
   "name": "VADİ",
-  "version": "2026.12.15",
-  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "version": "2026.12.16",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "SAMUELVANUNU",
   "scrapers": [
     {
+      "id": "1vegamovies",
+      "name": "1vegamovies",
+      "description": "1vegamovies.shop — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/1vegamovies.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=1vegamovies.shop&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "asyaanimeleri",
       "name": "Asya Animeleri",
-      "description": "asyaanimeleri.top — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "asyaanimeleri.top — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
@@ -28,8 +50,8 @@
     {
       "id": "atv",
       "name": "ATV",
-      "description": "atv.com.tr — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "atv.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "movie",
@@ -50,8 +72,8 @@
     {
       "id": "cizgimax",
       "name": "ÇizgiMax",
-      "description": "cizgimax.online — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "cizgimax.online — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "movie",
@@ -72,8 +94,8 @@
     {
       "id": "cizgivedizi",
       "name": "Çizgi ve Dizi",
-      "description": "cizgivedizi.net — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "cizgivedizi.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
@@ -93,8 +115,8 @@
     {
       "id": "ddizi",
       "name": "Ddizi",
-      "description": "ddizi.tel — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "ddizi.tel — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
@@ -114,8 +136,8 @@
     {
       "id": "dizibal",
       "name": "DiziBal",
-      "description": "dizibal.org — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "dizibal.org — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
@@ -135,8 +157,8 @@
     {
       "id": "dizibox",
       "name": "DiziBox",
-      "description": "ddizibox.icu — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "ddizibox.icu — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
@@ -154,10 +176,52 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "dizibox2",
+      "name": "DiziBox",
+      "description": "ddizibox.icu — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizibox2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=ddizibox.icu&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "dizibox22",
+      "name": "DiziBox 2",
+      "description": "ddizibox.icu — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizibox22.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=ddizibox.icu&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "diziboxizle",
       "name": "Dizibox İzle",
-      "description": "diziboxizle.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "diziboxizle.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
@@ -177,8 +241,8 @@
     {
       "id": "dizikorea",
       "name": "DiziKorea",
-      "description": "dizikorea3.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "dizikorea3.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
@@ -196,10 +260,31 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "dizilla",
+      "name": "Dizilla",
+      "description": "dizilla.la — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizilla.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizilla.la&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "dizimom",
       "name": "DiziMom",
-      "description": "ddizimom.biz — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "ddizimom.biz — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
@@ -217,10 +302,94 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "diziwatch",
+      "name": "diziwatch",
+      "description": "diziwatch.app — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/diziwatch.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=diziwatch.app&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "diziwatch2",
+      "name": "diziwatch 2",
+      "description": "diziwatch.org — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/diziwatch2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=diziwatch.org&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "diziyou",
+      "name": "Diziyou",
+      "description": "diziyou.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/diziyou.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=diziyou.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "diziyou2",
+      "name": "Diziyou 2",
+      "description": "diziyou.love — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/diziyou2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "fullhdfilm",
       "name": "Full HD Film",
-      "description": "fullhdfilm.org — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "fullhdfilm.org — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "movie",
@@ -241,8 +410,8 @@
     {
       "id": "fullhdfilm2",
       "name": "Full HD Film",
-      "description": "4kdizi.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "4kdizi.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
       "author": "SAMUELVANUNU",
       "supportedTypes": [
         "tv"
@@ -250,6 +419,442 @@
       "filename": "providers/fullhdfilm2.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=4kdizi.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "fullhdfilmizlesene",
+      "name": "FullHDFilmizlesene",
+      "description": "fullhdfilmizlesene.now — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fullhdfilmizlesene.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "hdfilmcehennemi",
+      "name": "HDFilmcehennemi",
+      "description": "hdfilmcehennemi.land — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmcehennemi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.land&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "hdfilmcehennemi2",
+      "name": "Hdfilmcehennemi 2",
+      "description": "hdfilmcehennemi.nl — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmcehennemi2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "hdfilmcehennemi3",
+      "name": "hdfilmcehennemi 3",
+      "description": "hdfilmcehennemiv9.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmcehennemi3.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemiv9.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "jetfilmizle",
+      "name": "JetFilmizle",
+      "description": "jetfilmizle.eu — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/jetfilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=jetfilmizle.eu&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "kanald",
+      "name": "Kanal D",
+      "description": "kanald.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/kanald.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=kanald.com.tr&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "liderfilm",
+      "name": "LİDERFİLM",
+      "description": "liderfilmizle.vip — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/liderfilm.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=liderfilmizle.vip&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nowtv",
+      "name": "Nowtv",
+      "description": "nowtv.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nowtv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=nowtv.com.tr&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "setfilmizle",
+      "name": "Set Film izle",
+      "description": "setfilmizle.ltd — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/setfilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "sezonlukdiziizle",
+      "name": "Sezonluk Dizi izle",
+      "description": "sezonlukdizi.cc — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/sezonlukdiziizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "showtv",
+      "name": "Show TV",
+      "description": "showtv.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/showtv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=showtv.com.tr&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "sinemacc",
+      "name": "Sinema CC",
+      "description": "sinemacc.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/sinemacc.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "site55229",
+      "name": "قصة عشق",
+      "description": "st.3ick.xyz — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/site55229.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=st.3ick.xyz&sz=128",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "startv",
+      "name": "StarTv",
+      "description": "startv.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/startv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=startv.com.tr&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "superfilmizle",
+      "name": "Superfilmizle",
+      "description": "superfilmizle2.icu — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/superfilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=superfilmizle2.icu&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "trdiziizle",
+      "name": "Trdiziizle",
+      "description": "trdiziizle.tv — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/trdiziizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "trt1",
+      "name": "TRT1",
+      "description": "trt1.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/trt1.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=trt1.com.tr&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "tv2",
+      "name": "Tv2",
+      "description": "tv2.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/tv2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=tv2.com.tr&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "tvdizilertv",
+      "name": "TvDiziler.tv",
+      "description": "tvdiziler.tv — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/tvdizilertv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=tvdiziler.tv&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "webteizle",
+      "name": "Webteizle",
+      "description": "webteizle.info — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/webteizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
       "contentLanguage": [
         "tr"
       ],
