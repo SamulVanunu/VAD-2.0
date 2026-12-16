@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-16T17:04:40.613Z",
+  "builtAt": "2026-12-16T17:15:34.324Z",
   "repo": "SamulVanunu/VAD-2.0",
-  "sites": 63,
+  "sites": 71,
   "bundles": 1,
   "cloudstreamModules": [
     "P1vegamovies",
@@ -45,10 +45,18 @@
     "HDFilmcehennemi",
     "Hdfilmcehennemi2",
     "Hdfilmcehennemi3",
+    "HDFilmDelisi",
     "JetFilmizle",
     "KanalD",
+    "KultFilmler",
+    "Kuramanime",
+    "Latanime",
     "LIDERFILM",
+    "MovieRulz",
+    "MySeed",
     "Nowtv",
+    "Pelisplushd",
+    "Puhutv",
     "SetFilmIzle",
     "SezonlukDiziIzle",
     "ShowTV",
@@ -69,6 +77,6 @@
     "WW1",
     "TRPaket"
   ],
-  "nuvioProviders": 63,
+  "nuvioProviders": 71,
   "errors": []
 }

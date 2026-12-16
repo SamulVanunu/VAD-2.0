@@ -51,10 +51,18 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanun
 - **HDFilmcehennemi** — https://www.hdfilmcehennemi.land
 - **Hdfilmcehennemi 2** — https://www.hdfilmcehennemi.nl
 - **hdfilmcehennemi 3** — https://hdfilmcehennemiv9.com
+- **HDFilmDelisi** — https://hdfilmdelisi1.com
 - **JetFilmizle** — https://jetfilmizle.eu
 - **Kanal D** — https://www.kanald.com.tr
+- **Kült Filmler** — https://kultfilmler.net
+- **Kuramanime** — https://v9.kuramanime.blog
+- **Latanime** — https://latanime.org
 - **LİDERFİLM** — https://liderfilmizle.vip
+- **MovieRulz** — https://movierulztvv.me
+- **MySeed** — https://myseed.sbs
 - **Nowtv** — https://www.nowtv.com.tr
+- **Pelisplushd** — https://pelisplushd.bz
+- **puhutv** — https://puhutv.com
 - **Set Film izle** — https://www.setfilmizle.ltd
 - **Sezonluk Dizi izle** — https://sezonlukdizi.cc
 - **Show TV** — https://www.showtv.com.tr

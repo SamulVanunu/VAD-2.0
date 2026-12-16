@@ -881,6 +881,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "hdfilmdelisi",
+      "name": "HDFilmDelisi",
+      "description": "hdfilmdelisi1.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmdelisi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmdelisi1.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "jetfilmizle",
       "name": "JetFilmizle",
       "description": "jetfilmizle.eu — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -925,6 +947,70 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "kultfilmler",
+      "name": "Kült Filmler",
+      "description": "kultfilmler.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/kultfilmler.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "kuramanime",
+      "name": "Kuramanime",
+      "description": "v9.kuramanime.blog — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/kuramanime.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=v9.kuramanime.blog&sz=128",
+      "contentLanguage": [
+        "id"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "latanime",
+      "name": "Latanime",
+      "description": "latanime.org — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/latanime.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=latanime.org&sz=128",
+      "contentLanguage": [
+        "es"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "liderfilm",
       "name": "LİDERFİLM",
       "description": "liderfilmizle.vip — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -947,6 +1033,50 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "movierulz",
+      "name": "MovieRulz",
+      "description": "movierulztvv.me — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/movierulz.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=movierulztvv.me&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "myseed",
+      "name": "MySeed",
+      "description": "myseed.sbs — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/myseed.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=myseed.sbs&sz=128",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "nowtv",
       "name": "Nowtv",
       "description": "nowtv.com.tr — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -959,6 +1089,50 @@
       "filename": "providers/nowtv.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=nowtv.com.tr&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "pelisplushd",
+      "name": "Pelisplushd",
+      "description": "pelisplushd.bz — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.2",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/pelisplushd.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=pelisplushd.bz&sz=128",
+      "contentLanguage": [
+        "es"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "puhutv",
+      "name": "puhutv",
+      "description": "puhutv.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "SAMUELVANUNU",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/puhutv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=puhutv.com&sz=128",
       "contentLanguage": [
         "tr"
       ],
