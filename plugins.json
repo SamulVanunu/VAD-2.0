@@ -62,6 +62,26 @@
         "name": "Anime4up"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=jet.animerco.org&sz=128",
+        "fileHash": "sha256-db603574efce48ed44205c60694151701a226ac07ae48f9057e271fc5d628f35",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291485,
+        "status": 1,
+        "language": "ar",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Animerco",
+        "description": "Animerco (jet.animerco.org) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Animerco.cs3",
+        "name": "Animerco"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=animesalt.cx&sz=128",
         "fileHash": "sha256-0e023918ec232e0d1093bb9ae43f0a5a53899ae67a31d7dc0311c439193bda16",
         "apiVersion": 1,
@@ -180,6 +200,46 @@
         "description": "Animesultra (ww.animesultra.space) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Animesultra.cs3",
         "name": "Animesultra"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animevost.fr&sz=128",
+        "fileHash": "sha256-dfa225d4947a57ac090c4fd3ee236e058c4499557a70db4dbe154681e0ea2655",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291548,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "AnimeVOSTFr",
+        "description": "AnimeVOST.fr (animevost.fr) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/AnimeVOSTFr.cs3",
+        "name": "AnimeVOSTFr"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animeworld.ac&sz=128",
+        "fileHash": "sha256-1f0c59d5796e7844be4f6d3b8a1aec3e2bde67d1316c4f0f10775ecfb513a249",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291575,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "AnimeWorld",
+        "description": "AnimeWorld (animeworld.ac) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/AnimeWorld.cs3",
+        "name": "AnimeWorld"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
@@ -502,6 +562,110 @@
         "description": "Diziyou 2 (diziyou.love) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Diziyou2.cs3",
         "name": "Diziyou2"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmizyon.net&sz=128",
+        "fileHash": "sha256-3cd6b2edfa68663d889c671621905e93fee5f5dc9d9a9df304ef14305ea58b1f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291468,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Filmizyon",
+        "description": "Filmizyon - (filmizyon.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Filmizyon.cs3",
+        "name": "Filmizyon"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmodu.cafe&sz=128",
+        "fileHash": "sha256-f14353854ed87de7cc1164e77b5115634afbf2b5bdf5a910153c57fd3cb3eb7b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291319,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Filmmodu",
+        "description": "Filmmodu (filmmodu.cafe) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Filmmodu.cs3",
+        "name": "Filmmodu"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmodu.one&sz=128",
+        "fileHash": "sha256-edf0342b674d7a5982485cbe7be2ff648e10de70da552b9f0a0ffbb42ad5689d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291541,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Filmmodu2",
+        "description": "Filmmodu 2 (filmmodu.one) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Filmmodu2.cs3",
+        "name": "Filmmodu2"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmpalast.to&sz=128",
+        "fileHash": "sha256-eb732acf9ca0d78fe3b53656c76e12ba77e577ffef7d1a91c5d76be57b22bcee",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291216,
+        "status": 1,
+        "language": "de",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Filmpalast",
+        "description": "Filmpalast (filmpalast.to) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Filmpalast.cs3",
+        "name": "Filmpalast"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullanime.fr&sz=128",
+        "fileHash": "sha256-97787a7d92be9d540eab76582c9116dc724edc571c70d8c27348ff62b4e19774",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291298,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "FullAnime",
+        "description": "FullAnime (fullanime.fr) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/FullAnime.cs3",
+        "name": "FullAnime"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilm.org&sz=128",
@@ -879,6 +1043,27 @@
         "name": "Site14534"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=w.cimacub.com&sz=128",
+        "fileHash": "sha256-353ccfe236ca779207f26a8c51001bf6486bb7569f9cbcc7a26ccc2699669335",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291801,
+        "status": 1,
+        "language": "ar",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Site31624",
+        "description": "\u0633\u064a\u0645\u0627 \u0643\u0644\u0648\u0628 (w.cimacub.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Site31624.cs3",
+        "name": "Site31624"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=aflaam.com&sz=128",
         "fileHash": "sha256-d838f0a85c197238a4f8c18091d65ac5c2a01519b9a106d92c8bf6491ed3da5e",
         "apiVersion": 1,
@@ -1105,5 +1290,26 @@
         "description": "Webteizle (webteizle.info) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Webteizle.cs3",
         "name": "Webteizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ww1.asia2tv.pw&sz=128",
+        "fileHash": "sha256-db3247d38103babb5f590cc09aa5bd18c1bbfd9146d7889e1f6a860194e8ad46",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291514,
+        "status": 1,
+        "language": "ar",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "WW1",
+        "description": "WW1 (ww1.asia2tv.pw) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/WW1.cs3",
+        "name": "WW1"
     }
 ]
