@@ -21,11 +21,11 @@
         "name": "AflamStream"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=allmovieland.art&sz=128",
-        "fileHash": "sha256-7bca1748531c51a94e1b527896e983e6f4bd678dfed1b2b893a1ab9e011d5b5e",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=anilibria.tv&sz=128",
+        "fileHash": "sha256-3fb77fa6925b844ff60297c494b8ab36c408ea0835d61c77b92462dbb12f9acd",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
-        "fileSize": 291191,
+        "fileSize": 291308,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -36,10 +36,70 @@
             "TvSeries"
         ],
         "version": 23001,
-        "internalName": "Allmovieland",
-        "description": "Allmovieland (allmovieland.art) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Allmovieland.cs3",
-        "name": "Allmovieland"
+        "internalName": "Anilibria",
+        "description": "Anilibria (anilibria.tv) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Anilibria.cs3",
+        "name": "Anilibria"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animee4up.com&sz=128",
+        "fileHash": "sha256-866bf8ba0f5c32c96d2a84a27384ce879cbca1fba5156aaea7d88e71ba0633a8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291599,
+        "status": 1,
+        "language": "ar",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23002,
+        "internalName": "Anime4up",
+        "description": "\u0627\u0646\u0645\u064a \u0641\u0648\u0631 \u0627\u0628 Anime4up (animee4up.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Anime4up.cs3",
+        "name": "Anime4up"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animesalt.cx&sz=128",
+        "fileHash": "sha256-0e023918ec232e0d1093bb9ae43f0a5a53899ae67a31d7dc0311c439193bda16",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291345,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "AnimeSalt",
+        "description": "Anime Salt (animesalt.cx) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/AnimeSalt.cs3",
+        "name": "AnimeSalt"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animes-sama.su&sz=128",
+        "fileHash": "sha256-f0c9fd0b0fdfcbb1d784f38034fec3c11fab760372fefe474a1ae9e7ee76365f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291522,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "AnimesSama",
+        "description": "Animes-sama (animes-sama.su) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/AnimesSama.cs3",
+        "name": "AnimesSama"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
@@ -779,6 +839,26 @@
         "description": "\u0642\u0635\u0629 \u0639\u0634\u0642 (st.3ick.xyz) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Site55229.cs3",
         "name": "Site55229"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=anime-phoenix.com&sz=128",
+        "fileHash": "sha256-7a451b9cef858b3622157311b9e0ef02c099c927a19cdcf33d225862a80c495d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SamulVanunu/VAD-2.0",
+        "fileSize": 291581,
+        "status": 1,
+        "language": "ar",
+        "authors": [
+            "SAMUELVANUNU"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Site9845",
+        "description": "\u0623\u0646\u0645\u064a \u0641\u064a\u0646\u064a\u0643\u0633 (anime-phoenix.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/Site9845.cs3",
+        "name": "Site9845"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=startv.com.tr&sz=128",
