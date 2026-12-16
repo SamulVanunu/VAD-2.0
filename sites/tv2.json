@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "tv2",
+  "name": "Tv2",
+  "mainUrl": "https://www.tv2.com.tr",
+  "lang": "en",
+  "types": ["Movie", "TvSeries"],
+  "iconUrl": "",
+  "version": 1,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/arama?q={query}",
+    "method": "GET",
+    "body": null,
+    "item": "a.thumbnail",
+    "title": "img@alt || a@text || @text",
+    "href": "a@href",
+    "poster": "img@data-src || img@src",
+    "year": null,
+    "base": null,
+    "itemUrl": null,
+    "jsonVar": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": "div.swiper-slide"
+    },
+    {
+      "name": "Göz At",
+      "url": "{mainUrl}/",
+      "item": "section.section.section-thumbnails-withads div.item.swiper-slide"
+    }
+  ],
+  "load": {
+    "title": "meta[property=og:title]@content || title@text",
+    "poster": "meta[property=og:image]@content",
+    "plot": "meta[property=og:description]@content || meta[name=description]@content",
+    "year": null,
+    "tags": "[class*=categor] a@text",
+    "episodes": null,
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "url": null,
+    "recommendations": {
+      "item": "div.item.swiper-slide",
+      "title": "[class*=title]@text",
+      "href": "a@href",
+      "poster": "img@data-src || img@src"
+    }
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": [],
+    "prefer": [],
+    "only": false,
+    "headers": null,
+    "chain": null,
+    "chainPage": null
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": "{mainUrl}/canli-yayin",
+  "m3u": null
+}

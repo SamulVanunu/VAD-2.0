@@ -3,25 +3,53 @@
 Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; GitHub Actions her değişiklikte CloudStream ve Nuvio eklentilerini `builds` dalına derler.
 
 ## CloudStream
-- Depo: `https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/repo.json`
-- Tek dokunuş: [cloudstreamrepo://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/repo.json](cloudstreamrepo://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/repo.json)
+- Depo: `https://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/repo.json`
+- Tek dokunuş: [cloudstreamrepo://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/repo.json](cloudstreamrepo://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/repo.json)
 
 ## Nuvio
-- Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanunu/VAD-2.0/builds/manifest.json`
+- Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/manifest.json`
 
-## Siteler (12)
+## Siteler (40)
+- 1vegamovies — https://1vegamovies.shop
 - Asya Animeleri — https://asyaanimeleri.top
 - ATV — https://www.atv.com.tr
 - Ddizi — https://www.ddizi.tel
 - DiziBal — https://dizibal.org
 - DiziBox — https://ddizibox.icu
+- DiziBox — https://ddizibox.icu
+- DiziBox 2 — https://ddizibox.icu
 - Dizibox İzle — https://diziboxizle.com
 - DiziKorea — https://dizikorea3.com
+- Dizilla — https://dizilla.la
 - DiziMom — https://ddizimom.biz
+- diziwatch — https://diziwatch.app
+- diziwatch 2 — https://diziwatch.org
+- Diziyou — https://diziyou.net
+- Diziyou 2 — https://www.diziyou.love
 - Full HD Film — https://fullhdfilm.org
 - Full HD Film — https://www.4kdizi.com
+- FullHDFilmizlesene — https://www.fullhdfilmizlesene.now
+- HDFilmcehennemi — https://www.hdfilmcehennemi.land
+- Hdfilmcehennemi 2 — https://www.hdfilmcehennemi.nl
+- hdfilmcehennemi 3 — https://hdfilmcehennemiv9.com
+- JetFilmizle — https://jetfilmizle.eu
+- Kanal D — https://www.kanald.com.tr
+- LİDERFİLM — https://liderfilmizle.vip
+- Nowtv — https://www.nowtv.com.tr
+- Set Film izle — https://www.setfilmizle.ltd
+- Sezonluk Dizi izle — https://sezonlukdizi.cc
+- Show TV — https://www.showtv.com.tr
+- Sinema CC — https://sinemacc.com
+- StarTv — https://www.startv.com.tr
+- Superfilmizle — https://superfilmizle2.icu
+- Trdiziizle — https://www.trdiziizle.tv
+- TRT1 — https://www.trt1.com.tr
+- Tv2 — https://www.tv2.com.tr
+- TvDiziler.tv — https://tvdiziler.tv
+- Webteizle — https://webteizle.info
 - Çizgi ve Dizi — https://cizgivedizi.net
 - ÇizgiMax — https://cizgimax.online
+- قصة عشق — https://st.3ick.xyz
 
 ## Paketler
 - TR: asyaanimeleri, atv, ddizi, dizibal, dizibox, diziboxizle, dizikorea, dizimom, fullhdfilm, fullhdfilm2
