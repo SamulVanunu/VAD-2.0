@@ -9,10 +9,11 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SamulVanunu/vad-2.0/builds/manifest.json`
 
-## Siteler (79)
+## Siteler (83)
 - 1vegamovies — https://1vegamovies.shop
 - 4KHDHub — https://4khdhub.lol
 - aflam stream — https://aflamstream.com
+- Anikoto — https://anikoto.cz
 - Anilibria — https://anilibria.tv
 - Anime Salt — https://animesalt.cx
 - Anime Salt 2 — https://animesalt.cx
@@ -23,7 +24,9 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - AnimeSite — https://animesite.fr
 - Animesultra — https://ww.animesultra.space
 - AnimeVOST.fr — https://animevost.fr
+- Animevostfr — https://animevostfr.org
 - AnimeWorld — https://www.animeworld.ac
+- Animoflix — https://animoflix.to
 - Asya Animeleri — https://asyaanimeleri.top
 - ATV — https://www.atv.com.tr
 - Ddizi — https://www.ddizi.tel
@@ -63,6 +66,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - puhutv — https://puhutv.com
 - PUSATFILM21 — https://new2.pusatfilm21info.com
 - rarefilmm — https://rarefilmm.com
+- Selcukflix — https://selcukflix.app
 - SenAnimes — https://senanimes.com
 - Set Film izle — https://www.setfilmizle.ltd
 - Sezonluk Dizi izle — https://sezonlukdizi.cc
